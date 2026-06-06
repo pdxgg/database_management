@@ -1,0 +1,16 @@
+server:
+  address: 127.0.0.1
+  port: 9006
+spring:
+  application:
+    name: my_db_app
+  jackson:
+    default-property-inclusion: non_null
+  servlet:
+    multipart:
+      max-file-size: 512MB
+      max-request-size: 512MB
+app:
+  query:
+    max-rows: 500
+    timeout-seconds: 30
