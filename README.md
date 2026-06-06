@@ -2,6 +2,8 @@
 
 My DB App 是一个基于 Spring Boot 和 Vue 3 的 MySQL Web 管理工具，目标是提供类似 Navicat 的常用数据库管理能力。
 
+![mydb_img1.png](img/mydb_img1.png)
+
 本文档同时面向使用者、开发者和后续接手项目的智能体。开始修改代码前，请先阅读“项目结构”“前端交互模型”“后端调用链”和“当前限制”。
 
 ## 1. 当前能力
